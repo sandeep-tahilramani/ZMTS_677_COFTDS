@@ -1,0 +1,1 @@
+sap.ui.define(["sap/suite/ui/generic/template/lib/AppComponent"],function(e){return e.extend("com.chobani.zmts_677_coftds.Component",{metadata:{manifest:"json"}})});

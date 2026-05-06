@@ -1,0 +1,34 @@
+<edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Version="4.0">
+	<edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/></edmx:Reference>
+	<edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/></edmx:Reference>
+	<edmx:Reference
+		Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/></edmx:Reference>
+	<edmx:Reference Uri="../../../sap/zc_mts_677_batch_tds_cal_cds/$metadata"><edmx:Include Namespace="ZC_MTS_677_BATCH_TDS_CAL_CDS" Alias="SAP"/></edmx:Reference>
+	<edmx:DataServices>
+		<Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="zc_mts_677_batch_tds_cal_cds_van.v1">
+			<Annotations Target="ZC_MTS_677_BATCH_TDS_CAL_CDS.ZC_MTS_677_BATCH_TDS_CALType">
+				<Annotation Term="UI.LineItem">
+					<Collection>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="Material"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="Plant"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="Sloc"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="batch"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="MaterialGroup"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="MaterialDescription"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="TDS"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="BaseUoM"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="TotalStock"/></Record>
+						<Record Type="UI.DataField"><PropertyValue Property="Value" Path="StandardTDS"/></Record>
+					</Collection>
+				</Annotation>
+				<Annotation Term="UI.SelectionFields">
+					<Collection>
+						<PropertyPath>Plant</PropertyPath>
+						<PropertyPath>Material</PropertyPath>
+						<PropertyPath>Sloc</PropertyPath>
+					</Collection>
+				</Annotation>
+			</Annotations>
+		</Schema>
+	</edmx:DataServices>
+</edmx:Edmx>
